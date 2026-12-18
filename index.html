@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="id" data-page="home">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ROMTERA — Beranda | Respon Optimal Manekin Tersedak</title>
+  <meta name="description"
+    content="ROMTERA (Respon Optimal Manekin Tersedak untuk Orang Awam) — media edukasi dan simulasi pertolongan pertama tersedak ukuran Dewasa &amp; Anak karya mahasiswa Universitas Muhammadiyah Purwokerto." />
+  <link rel="icon" type="image/png" href="img/favicon.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body data-page="home">
+
+  <div class="theme-bg-gradient" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="theme-bg-batik" aria-hidden="true"></div>
+  <div class="theme-bg-watermark" aria-hidden="true"></div>
+
+  <div class="sidebar-backdrop" id="sidebar-backdrop" onclick="closeSidebar()"></div>
+
+  <!-- LEFT SIDEBAR NAVIGATION -->
+  <aside class="site-sidebar" id="site-sidebar" aria-label="Navigasi Sidebar">
+    <div class="sidebar-top">
+      <div class="sidebar-brand-row">
+        <a href="index.html" class="brand-link">
+          <div class="brand-logo-box">
+            <img src="img/logo-romtera-mark.png" alt="Logo ROMTERA" />
+          </div>
+          <div>
+            <span class="brand-title">ROMTERA</span>
+            <span class="brand-sub">MEDICAL SIMULATION</span>
+          </div>
+        </a>
+        <button type="button" class="sidebar-close-btn" aria-label="Tutup menu" onclick="closeSidebar()">✕</button>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="index.html" class="active">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 10.5 12 3l9 7.5" />
+            <path d="M5 9.5V20h14V9.5" />
+          </svg>
+          <span>Beranda</span>
+        </a>
+        <a href="produk.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span>Produk &amp; Harga</span>
+        </a>
+        <a href="edukasi.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z" />
+            <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z" />
+          </svg>
+          <span>Modul Edukasi</span>
+        </a>
+        <a href="galeri.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="2" />
+            <circle cx="9" cy="9" r="2" />
+            <path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21" />
+          </svg>
+          <span>Galeri</span>
+        </a>
+        <a href="tentang.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10" />
+            <path d="M12 16v-4" />
+            <path d="M12 8h.01" />
+          </svg>
+          <span>Tentang Kami</span>
+        </a>
+        <a href="tim.html">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+            <circle cx="9" cy="7" r="4" />
+            <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+            <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+          </svg>
+          <span>Tim Kami</span>
+        </a>
+      </nav>
+    </div>
+
+    <div class="sidebar-footer">
+      <button type="button" class="btn-login-nav guest-only" onclick="openLoginModal()">Login Tim</button>
+      <div class="admin-status-box admin-only">
+        <span>Admin Aktif</span>
+        <button type="button" class="btn-logout-sm" onclick="logoutAdmin()">Keluar</button>
+      </div>
+      <div class="font-mono" style="font-size:9px; color:#64748B; text-align:center;">UMP PURWOKERTO · 2026</div>
+    </div>
+  </aside>
+
+  <!-- MOBILE TOPBAR -->
+  <header class="mobile-topbar">
+    <a href="index.html" class="brand-link">
+      <div class="brand-logo-box" style="width:2.15rem; height:2.15rem;">
+        <img src="img/logo-romtera-mark.png" alt="Logo ROMTERA" />
+      </div>
+      <div>
+        <span class="brand-title" style="font-size:1.05rem;">ROMTERA</span>
+        <span class="brand-sub" style="font-size:6.5px;">MEDICAL SIMULATION</span>
+      </div>
+    </a>
+    <div style="display:flex; align-items:center; gap:0.45rem;">
+      <button type="button" class="btn-login-nav guest-only" style="width:auto; padding:0.35rem 0.7rem;"
+        onclick="openLoginModal()">Login</button>
+      <div class="admin-status-box admin-only" style="padding:0.25rem 0.5rem; font-size:9px;">
+        <span>Admin</span>
+        <button type="button" class="btn-logout-sm" onclick="logoutAdmin()">✕</button>
+      </div>
+      <button type="button" class="menu-toggle-btn" aria-label="Buka sidebar" onclick="openSidebar()">☰</button>
+    </div>
+  </header>
+
+  <div class="main-shell">
+    <div class="admin-toolbar admin-only">
+      <div class="container admin-toolbar-inner">
+        <div><strong>Mode Editor Tim ROMTERA</strong> — Anda dapat mengedit produk, galeri, profil tim, &amp; modul
+          edukasi.</div>
+        <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+          <button type="button" class="admin-btn secondary" onclick="exportBackup()">Ekspor JSON</button>
+          <button type="button" class="admin-btn secondary" onclick="triggerImportBackup()">Impor JSON</button>
+          <button type="button" class="admin-btn danger" onclick="resetAllData()">Reset Default</button>
+        </div>
+      </div>
+    </div>
+
+    <main>
+      <section class="page-section" style="padding-top:3.25rem;">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="reveal">
+              <div class="hero-badge">
+                <span class="pulse-dot"></span>
+                <span>INOVASI MEDIS INDONESIA · UMP PURWOKERTO</span>
+              </div>
+              <h1 class="hero-h1">
+                ROMTERA Mannequin:
+                <span class="hero-h1-sub">Edukatif &amp; Terpadu</span>
+              </h1>
+              <p class="hero-p">
+                Latih keterampilan pertolongan pertama tersedak (<em>Heimlich Maneuver</em>) dengan media simulasi
+                interaktif yang ekonomis, realistis, dan mudah dipahami. Hadir dalam dua ukuran (Dewasa &amp; Anak)
+                berbalut rompi biru tua bermotif Batik Banyumasan dengan bukaan abdomen, sensor tekanan perut, lampu
+                indikator, serta fitur panduan suara dan layar LCD tampilan suara napas pada Paket Plus.
+              </p>
+              <div class="hero-btns">
+                <a href="produk.html" class="btn-hero-gold">
+                  <span>Lihat Produk &amp; Harga</span>
+                  <span>&rsaquo;</span>
+                </a>
+                <a href="edukasi.html" class="btn-hero-glass">
+                  Buka Modul Edukasi
+                </a>
+              </div>
+            </div>
+
+            <div class="hero-stage-outer reveal">
+              <div class="hero-stage-card">
+                <div class="x3-stage" id="x3-stage" onclick="nextHeroSlide()">
+                  <div class="x3-backdrop-text">
+                    <div>ROMTERA</div>
+                    <div>MANNEQUIN</div>
+                  </div>
+                  <div class="x3-floor-shadow"></div>
+                  <div id="x3-items"></div>
+                  <button type="button" class="x3-arrow prev" aria-label="Previous image"
+                    onclick="event.stopPropagation(); prevHeroSlide();">&lsaquo;</button>
+                  <button type="button" class="x3-arrow next" aria-label="Next image"
+                    onclick="event.stopPropagation(); nextHeroSlide();">&rsaquo;</button>
+                  <div class="x3-dots" id="x3-dots"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Portal Halaman Menu -->
+          <div class="portal-grid">
+            <a href="produk.html" class="portal-card reveal">
+              <small>01 · Katalog</small>
+              <strong>Produk &amp; Harga</strong>
+              <span>Paket Basic (Rp 780rb) &amp; Paket Plus (Rp 1,2jt) lengkap dengan fitur dan pemesanan langsung
+                WhatsApp.</span>
+            </a>
+            <a href="edukasi.html" class="portal-card reveal">
+              <small>02 · Panduan Klinis</small>
+              <strong>Modul Edukasi</strong>
+              <span>Kompendium pertolongan pertama tersedak terstruktur untuk mitra, institusi, &amp; demo simulasi
+                sensor.</span>
+            </a>
+            <a href="galeri.html" class="portal-card reveal">
+              <small>03 · Dokumentasi</small>
+              <strong>Galeri Kegiatan</strong>
+              <span>Slot dokumentasi kegiatan lapangan dan pelatihan yang dapat diperbarui melalui mode admin.</span>
+            </a>
+            <a href="tim.html" class="portal-card reveal">
+              <small>04 · Organisasi</small>
+              <strong>Tim &amp; ID Card 3D</strong>
+              <span>Profil tim pengembang UMP beserta kartu lanyard interaktif 3D.</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER WITH REAL SOCIAL MEDIA LOGOS -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="footer-brand-pill">
+              <img src="img/logo-romtera-full.png" alt="Logo Resmi ROMTERA" />
+            </div>
+            <p style="color:#94A3B8; font-size:0.78rem; line-height:1.65; max-width:22rem; margin-top:0.85rem;">
+              ROMTERA (Respon Optimal Manekin Tersedak untuk Orang Awam) merupakan inovasi media edukasi &amp; simulasi
+              pertolongan pertama tersedak ukuran Dewasa dan Anak beridentitas Batik Banyumasan.
+            </p>
+          </div>
+
+          <div>
+            <h4 style="font-size:0.95rem; font-weight:700; color:#fff;">Supported By</h4>
+            <ul
+              style="list-style:none; display:grid; gap:0.55rem; margin-top:0.85rem; font-size:0.85rem; color:#94A3B8;">
+              <li>UMP</li>
+              <li>Kemahasiswaan Dikti</li>
+              <li>Belmawa Dikti</li>
+              <li>ISBI UMP</li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 style="font-size:0.95rem; font-weight:700; color:#fff;">Platform &amp; Sosial</h4>
+            <a class="footer-link" href="https://instagram.com/Romtera.team" target="_blank" rel="noopener noreferrer">
+              <div class="footer-icon-box">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="2" width="20" height="20" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                </svg>
+              </div>
+              <span>@Romtera.team</span>
+            </a>
+            <a class="footer-link" href="https://www.tiktok.com/@Romtera.team" target="_blank"
+              rel="noopener noreferrer">
+              <div class="footer-icon-box">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor">
+                  <path
+                    d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.17-2.89-.6-4.09-1.5-.76-.59-1.39-1.39-1.8-2.3v7.8c.08 2.94-1.56 5.76-4.3 6.9-2.73 1.15-6.06.41-8.01-1.78-2.22-2.43-2.12-6.5-.04-8.8 1.95-2.2 5.25-2.8 7.84-1.44v4.07c-1.26-.82-2.95-.67-4.02.43-.98 1.05-.98 2.76 0 3.81.98 1.05 2.67 1.13 3.75.18.52-.46.77-1.15.75-1.84V.02z" />
+                </svg>
+              </div>
+              <span>@Romtera.team</span>
+            </a>
+            <a class="footer-link" href="https://www.youtube.com/@Romtera.team" target="_blank"
+              rel="noopener noreferrer">
+              <div class="footer-icon-box">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                  <path
+                    d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4L15.8 12l-6.2 3.6z" />
+                </svg>
+              </div>
+              <span>Romtera team</span>
+            </a>
+          </div>
+
+          <div>
+            <h4 style="font-size:0.95rem; font-weight:700; color:#fff;">Hubungi Kami</h4>
+            <div class="footer-link">
+              <div class="footer-icon-box">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+              </div>
+              <span>Purwokerto, Indonesia</span>
+            </div>
+            <a class="footer-link" href="https://api.whatsapp.com/send?phone=6285726502612" target="_blank"
+              rel="noopener noreferrer">
+              <div class="footer-icon-box">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+              </div>
+              <span>085726502612</span>
+            </a>
+            <a class="footer-link" href="mailto:romtera.team@gmail.com">
+              <div class="footer-icon-box">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="2" y="4" width="20" height="16" rx="2" />
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                </svg>
+              </div>
+              <span style="word-break:break-all;">romtera.team@gmail.com</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 ROMTERA Mannequin (Inovasi Medis UMP). All rights reserved.</p>
+          <p style="letter-spacing:0.12em; text-transform:uppercase;">UNIVERSITAS MUHAMMADIYAH PURWOKERTO</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/supabase-client.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+
+</html>
